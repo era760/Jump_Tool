@@ -1,2 +1,6 @@
-# Jump_Tool
-A lightning-fast directory jumping tool written in C.
+# Jump_Tool 
+コマンドラインの移動を爆速にする、C言語製の自作ツール。（自分初の本腰を入れたプロジェクト）
+
+## 機能 (予定)
+- `Jump_Tool --add <name> <path>` : ショートカットの登録
+- `j <name>` : 登録した場所へワープ！
